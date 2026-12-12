@@ -32,6 +32,14 @@
     </td>
   </tr>
   <tr>
+    <td align="center"><img src="img/curtain.png" width="56" height="56" alt=""></td>
+    <td>
+      <b><a href="https://curtain.saaquiblabs.com">Curtain</a></b> · macOS · <a href="https://github.com/saaquiblabs/curtain">repo</a><br>
+      Turn off every screen but yours. Windows stay where they are, and every monitor gets real
+      brightness, from the menu bar. <code>brew install saaquiblabs/tap/curtain</code>
+    </td>
+  </tr>
+  <tr>
     <td align="center"><img src="img/d-tox.png" width="56" height="56" alt=""></td>
     <td>
       <b><a href="https://d-tox.saaquiblabs.com">D-Tox</a></b> · Chrome extension · <a href="https://github.com/saaquiblabs/d-tox">repo</a><br>
@@ -47,22 +55,10 @@
       and makes them work. <code>brew install saaquiblabs/tap/lost-buttons</code>
     </td>
   </tr>
-  <tr>
-    <td align="center"><img src="img/curtain.png" width="56" height="56" alt=""></td>
-    <td>
-      <b><a href="https://curtain.saaquiblabs.com">Curtain</a></b> · macOS · early · <a href="https://github.com/saaquiblabs/curtain">repo</a><br>
-      Brightness for every screen, and a curtain to switch any of them off. A menu bar app.
-    </td>
-  </tr>
 </table>
 
-## How we work
-
-- **Research first.** We read primary sources before we write code, and keep what we found next to the code.
-- **Every claim cited.** A number on our pages links to where it came from. If we can't source it, we don't say it.
-- **Decisions logged.** Each choice gets a short record: what we chose, why, and what we turned down.
-
-Everything here is free and open source unless it says otherwise. Found a bug or have an idea?
-Open an issue on the product's repo, or write to [hello@saaquiblabs.com](mailto:hello@saaquiblabs.com).
+<p align="center">
+  <a href="https://curtain.saaquiblabs.com"><img src="img/curtain-preview.png" width="640" alt="Curtain: turn off every screen but yours. Its menu by day and at night, with one monitor turned off behind drapes."></a>
+</p>
 
 <sub>Founded by <a href="https://najmushsaaquib.com">Najmush Saaquib</a>.</sub>

@@ -58,7 +58,10 @@
 </table>
 
 <p align="center">
-  <a href="https://curtain.saaquiblabs.com"><img src="img/curtain-preview.png" width="640" alt="Curtain: turn off every screen but yours. Its menu by day and at night, with one monitor turned off behind drapes."></a>
+  <a href="https://curtain.saaquiblabs.com"><img src="img/curtain-preview.png" width="680" alt="Curtain: turn off every screen but yours. Its menu by day and at night, with one monitor turned off behind drapes."></a><br>
+  <sub>Curtain's menu, by day and at night.</sub>
 </p>
 
-<sub>Founded by <a href="https://najmushsaaquib.com">Najmush Saaquib</a>.</sub>
+<br>
+
+<p align="center"><sub>Made in India · Founded by <a href="https://najmushsaaquib.com">Najmush Saaquib</a></sub></p>
